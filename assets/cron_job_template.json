@@ -1,0 +1,19 @@
+{
+  "name": "Daily skill QA reminder",
+  "schedule": {
+    "kind": "cron",
+    "cron": "0 9 * * *",
+    "tz": "America/Los_Angeles"
+  },
+  "sessionTarget": "isolated",
+  "payload": {
+    "kind": "agentTurn",
+    "message": "Run the skill QA checklist for any new/changed skills and report issues."
+  },
+  "delivery": {
+    "mode": "announce",
+    "channel": "slack",
+    "to": "channel:C1234567890"
+  },
+  "deleteAfterRun": false
+}
